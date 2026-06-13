@@ -1,0 +1,4 @@
+📌 Topic: {topic}
+⚡ Importance: {importance}
+📝 Summary: {summary}
+🎯 Action: {action}

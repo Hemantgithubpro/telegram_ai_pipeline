@@ -1,0 +1,3 @@
+Analyze the Telegram message. Return JSON only. Required fields: topic, importance, summary, action. No markdown, no extra text.
+Message:
+{message}
